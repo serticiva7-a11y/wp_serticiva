@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja Osobna Web Stranica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .profile-img {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .section-padding {
+            padding: 60px 0;
+        }
+        .navbar {
+            background-color: #6f42c1 !important; /* Ljubičasta boja za stil */
+        }
+        .btn-custom {
+            background-color: #6f42c1;
+            color: white;
+        }
+        .btn-custom:hover {
+            background-color: #59359a;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Iva Sertić</a>
+            <div class="navbar-nav">
+                <a class="nav-link active" href="#">Početna</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h1 class="text-center mb-5">Moja Osobna Web Stranica</h1>
+
+        <div class="row align-items-center mb-5">
+            <div class="col-md-4 mb-4 mb-md-0">
+                <img src="https://static.vecteezy.com/system/resources/previews/043/345/257/non_2x/high-school-female-student-read-sketch-drawing-vector.jpg" alt="Iva Sertić" class="profile-img">
+            </div>
+            <div class="col-md-8">
+                <h2>O meni</h2>
+                <p class="lead">Zovem se <strong>Iva Sertić</strong>.</p>
+                <p>
+                    Studentica sam 5. godine <i>Učiteljskog studija u Slavonskom Brodu.</i>
+                    Trenutno sam u završnoj fazi studija i uskoro planiram diplomirati.
+                    Veselim se budućem radu u prosvjeti i radu s djecom.
+                </p>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="row section-padding">
+            <div class="col-12">
+                <h3 class="mb-4">Moji Hobiji</h3>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card h-100 p-3 mb-2 shadow-sm border-0">
+                            <h5>📚 Čitanje knjiga</h5>
+                            <p class="text-muted">
+                                Najviše volim čitati prije spavanja jer me to opušta nakon dugog dana.
+                                Moja najdraža knjiga, odnosno serijal, definitivno je Bridgerton.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 p-3 mb-2 shadow-sm border-0">
+                            <h5>🏐 Igranje odbojke</h5>
+                            <p class="text-muted">
+                                Odbojka mi je najdraža rekreacija, a najviše je volim igrati ljeti na pijesku s društvom.
+                                To mi je omiljeni način za provođenje slobodnog vremena na suncu.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 p-3 mb-2 shadow-sm border-0">
+                            <h5>🎨 Crtanje</h5>
+                            <p class="text-muted">
+                                Kreativna sam osoba i volim crtati baš sve što mi padne na pamet.
+                                Ipak, s obzirom na moj poziv, najviše uživam u ilustriranju stvari za djecu.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="row section-padding justify-content-center">
+            <div class="col-md-8">
+                <h2 class="text-center mb-4">Kontaktirajte Nas</h2>
+               
+                <form action="#" method="GET" class="bg-white p-4 shadow rounded">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Ime</label>
+                            <input type="text" name="ime" class="form-control" placeholder="Vaše ime" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Email adresa</label>
+                            <input type="email" name="email" class="form-control" placeholder="ime@primjer.com" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Poruka</label>
+                        <textarea name="poruka" class="form-control" rows="4" placeholder="Napišite nešto..."></textarea>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">Odaberite datum</label>
+                        <input type="date" name="datum" class="form-control">
+                    </div>
+
+                    <button type="submit" class="btn btn-custom w-100">Pošalji Poruku</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4 text-muted">
+        <p>&copy; 2026 Iva Sertić</p>
+    </footer>
+
+    <script src="java.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
